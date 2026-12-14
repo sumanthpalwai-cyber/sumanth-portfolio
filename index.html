@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sumanth | Sr. Technical Recruiter</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ffb020'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='42' font-weight='700' text-anchor='middle' fill='%230b1f3a'%3ES%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b1f3a">
 <meta name="description" content="Sumanth, Sr. Technical Recruiter and Sr. IT Talent Acquisition Specialist at Origin Tek Solutions, Charlotte, NC. Hiring for IT roles or looking for one? Start here.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -129,6 +131,45 @@ footer{padding:48px 0 8px;color:var(--muted);font-size:.9rem}
 }
 @media (max-width:560px){.sk{grid-template-columns:1fr;gap:6px}.rl{grid-template-columns:1fr}.cbox dl{grid-template-columns:1fr;gap:2px}.cbox dt{margin-top:8px}aside nav{grid-template-columns:1fr 1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slide{transition:none}}
+
+/* cute buttons */
+.acts a,.acts button,.go,.pill,.tabs button,.filters button,#theme,.cp,.ctl .cb,.mono{position:relative;overflow:hidden}
+.mono{flex-shrink:0}
+.acts a,.acts button,.go,.pill,.tabs button,.filters button,#theme,.ctl .cb{transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .2s,background .2s,color .2s,border-color .2s}
+.acts a,.acts button{border-radius:999px;padding:12px 18px}
+.acts a span,.acts button span{display:inline-block;margin-right:9px;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.acts a:hover span,.acts button:hover span{transform:rotate(-14deg) scale(1.3)}
+.acts a:not(.main):hover,.acts button:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.28);border-color:var(--amber)}
+.acts .main,.go{box-shadow:0 5px 0 #c98400,0 10px 20px rgba(255,176,32,.3)}
+.acts .main:hover,.go:hover{transform:translateY(-3px);box-shadow:0 8px 0 #c98400,0 14px 26px rgba(255,176,32,.45)}
+.acts .main:active,.go:active{transform:translateY(3px);box-shadow:0 2px 0 #c98400}
+.go{border-radius:999px;padding:13px 28px}
+.pill:hover{transform:translateY(-2px)}
+.tabs button:hover,.filters button:hover{transform:translateY(-2px) scale(1.05)}
+.acts a:not(.main):active,.acts button:active,.pill:active,.tabs button:active,.filters button:active,#theme:active{transform:scale(.95)}
+#theme:hover{transform:rotate(-4deg) scale(1.06);border-color:var(--amber)}
+.rl{transition:transform .2s,box-shadow .2s,border-color .2s}
+.rl:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(11,31,58,.14);border-color:var(--link)}
+.rl a{display:inline-block;transition:transform .2s}
+.rl a:hover{transform:translateX(5px);text-decoration:none}
+
+/* shine sweep, left to right */
+.acts a::before,.acts button::before,.go::before,.pill::before,.tabs button::before,.filters button::before,#theme::before,.ctl .cb::before,.mono::before{content:"";position:absolute;top:0;bottom:0;left:-80%;width:50%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);pointer-events:none;opacity:0}
+.acts a:hover::before,.acts button:hover::before,.pill:hover::before,.tabs button:hover::before,.filters button:hover::before,#theme:hover::before,.ctl .cb:hover::before{animation:shine .75s ease}
+.acts .main::before,.go::before,.mono::before{animation:shine 3.4s ease-in-out infinite}
+.go::before{animation-delay:1.4s}
+.mono::before{animation-delay:.6s}
+@keyframes shine{0%{left:-80%;opacity:0}12%{opacity:1}55%{left:135%;opacity:1}100%{left:135%;opacity:0}}
+
+/* glowing cursor */
+.cur-dot,.cur-ring{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;border-radius:50%;visibility:hidden}
+.cur-dot{width:10px;height:10px;margin:-5px 0 0 -5px;background:var(--amber);animation:blink 1.3s ease-in-out infinite}
+.cur-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:2px solid rgba(255,176,32,.75);box-shadow:0 0 14px rgba(255,176,32,.4);transition:width .25s,height .25s,margin .25s,background .25s,border-color .25s}
+body.cur-on .cur-dot,body.cur-on .cur-ring{visibility:visible}
+body.cur-hover .cur-ring{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(255,176,32,.16);border-color:var(--amber)}
+body.cur-down .cur-ring{width:24px;height:24px;margin:-12px 0 0 -12px}
+@keyframes blink{0%,100%{opacity:1;box-shadow:0 0 10px 3px rgba(255,176,32,.85),0 0 26px 9px rgba(255,176,32,.35)}50%{opacity:.4;box-shadow:0 0 4px 1px rgba(255,176,32,.4),0 0 10px 3px rgba(255,176,32,.15)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.cur-dot,.cur-ring{display:none}}
 </style>
 </head>
 <body>
@@ -141,11 +182,11 @@ footer{padding:48px 0 8px;color:var(--muted);font-size:.9rem}
 <div><h1>Sumanth</h1><p class="ttl">Sr. Technical Recruiter | Sr. IT Talent Acquisition Specialist<br>Origin Tek Solutions</p></div>
 <div class="mini"><div><b>5 yrs</b><span>in IT recruiting</span></div><div><b>100+</b><span>prime vendor and direct client connections</span></div></div>
 <div class="acts">
-<a class="main" id="mailbtn" href="#" target="_blank" rel="noopener">Send an email</a>
-<a href="tel:+14695292447">Call +1 (469) 529-2447</a>
-<a href="https://www.linkedin.com/in/sumanth-reddy-812213304" target="_blank" rel="noopener">LinkedIn</a>
-<a href="https://originteksolutions.com/" target="_blank" rel="noopener">Company website</a>
-<button id="vcf" type="button">Save my contact</button>
+<a class="main" id="mailbtn" href="#" target="_blank" rel="noopener"><span aria-hidden="true">&#9993;</span>Send an email</a>
+<a href="tel:+14695292447"><span aria-hidden="true">&#9742;</span>Call +1 (469) 529-2447</a>
+<a href="https://www.linkedin.com/in/sumanth-reddy-812213304" target="_blank" rel="noopener"><span aria-hidden="true">in</span>LinkedIn</a>
+<a href="https://originteksolutions.com/" target="_blank" rel="noopener"><span aria-hidden="true">&#8599;</span>Company website</a>
+<button id="vcf" type="button"><span aria-hidden="true">&#10010;</span>Save my contact</button>
 </div>
 <nav aria-label="Sections"><a href="#about">About</a><a href="#do">What I do</a><a href="#roles">Roles</a><a href="#skills">Skills</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
 <div class="sidefoot"><div id="qrbox" title="Scan to open this page"></div><button id="theme" type="button">Light / dark</button></div>
@@ -392,6 +433,33 @@ document.getElementById("theme").addEventListener("click",function(){
   var n=getComputedStyle(root).colorScheme==="dark"?"light":"dark";
   root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}
 });
+})();
+
+/* glow cursor */
+(function(){
+  var fine=window.matchMedia&&matchMedia("(hover:hover) and (pointer:fine)").matches;
+  var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches;
+  if(!fine||rm)return;
+  var dot=document.createElement("div"),ring=document.createElement("div"),b=document.body;
+  dot.className="cur-dot";ring.className="cur-ring";
+  dot.setAttribute("aria-hidden","true");ring.setAttribute("aria-hidden","true");
+  b.appendChild(ring);b.appendChild(dot);
+  var x=0,y=0,rx=0,ry=0,on=false;
+  document.addEventListener("mousemove",function(e){
+    x=e.clientX;y=e.clientY;
+    dot.style.transform="translate3d("+x+"px,"+y+"px,0)";
+    if(!on){on=true;rx=x;ry=y;b.classList.add("cur-on")}
+    var t=e.target.closest&&e.target.closest("a,button,input,select,label");
+    b.classList.toggle("cur-hover",!!t);
+  });
+  document.documentElement.addEventListener("mouseleave",function(){on=false;b.classList.remove("cur-on")});
+  document.addEventListener("mousedown",function(){b.classList.add("cur-down")});
+  document.addEventListener("mouseup",function(){b.classList.remove("cur-down")});
+  (function loop(){
+    rx+=(x-rx)*.18;ry+=(y-ry)*.18;
+    ring.style.transform="translate3d("+rx+"px,"+ry+"px,0)";
+    requestAnimationFrame(loop);
+  })();
 })();
 </script>
 </body>
