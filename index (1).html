@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sumanth | Sr. Technical Recruiter</title>
+<meta name="description" content="Sumanth, Sr. Technical Recruiter and Sr. IT Talent Acquisition Specialist at Origin Tek Solutions, Charlotte, NC. Hiring for IT roles or looking for one? Start here.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fb;--card:#fff;--ink:#0f1c33;--muted:#53627b;--line:#dce4f0;--side:#0b1f3a;--side2:#12305c;--on-side:#eef3fb;--on-side-m:#b7c6de;--amber:#ffb020;--amber-ink:#0b1f3a;--link:#2563eb;--soft:#e6eefe;
+--pat:none;
+--patside:none;
+--serif:"Fraunces",Georgia,serif;--sans:"DM Sans","Segoe UI",system-ui,sans-serif;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1322;--card:#111e33;--ink:#e9eff9;--muted:#9fb0cb;--line:#223452;--side:#071426;--side2:#0d2447;--link:#7ba5ff;--soft:#15294d;
+--pat:none;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1322;--card:#111e33;--ink:#e9eff9;--muted:#9fb0cb;--line:#223452;--side:#071426;--side2:#0d2447;--link:#7ba5ff;--soft:#15294d;
+--pat:none;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg) var(--pat);color:var(--ink);font:17px/1.65 var(--sans);display:grid;grid-template-columns:340px 1fr;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:6px}
+aside :focus-visible,.hero :focus-visible{outline-color:var(--amber)}
+
+aside{position:sticky;top:0;height:100vh;overflow:auto;background:var(--side) var(--patside);color:var(--on-side);padding:36px 28px;display:flex;flex-direction:column;gap:22px}
+.mono{width:72px;height:72px;border-radius:50%;background:var(--amber);color:var(--amber-ink);font:700 2rem var(--serif);display:grid;place-items:center}
+aside h1{font:700 2.1rem/1.05 var(--serif);margin:0}
+.ttl{color:var(--on-side-m);margin:4px 0 0;font-size:.98rem;line-height:1.45}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mini div{background:var(--side2);border-radius:12px;padding:12px 14px}
+.mini b{display:block;font:700 1.5rem/1 var(--serif);color:var(--amber)}
+.mini span{font-size:.8rem;color:var(--on-side-m);line-height:1.3;display:block;margin-top:4px}
+.acts{display:grid;gap:9px}
+.acts a,.acts button{display:block;text-align:center;text-decoration:none;padding:11px 14px;border-radius:10px;font-weight:700;font-size:.95rem;border:1.5px solid rgba(255,255,255,.28);color:var(--on-side);background:none}
+.acts a:hover,.acts button:hover{background:rgba(255,255,255,.08)}
+.acts .main{background:var(--amber);border-color:var(--amber);color:var(--amber-ink)}
+.acts .main:hover{filter:brightness(1.06);background:var(--amber)}
+aside nav{display:grid;gap:2px;font-size:.95rem}
+aside nav a{color:var(--on-side-m);text-decoration:none;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+aside nav a:hover{color:#fff}
+.sidefoot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+#qrbox{background:#fff;padding:6px;border-radius:8px;line-height:0}
+#qrbox svg{width:84px;height:84px}
+#theme{background:none;border:1.5px solid rgba(255,255,255,.28);color:var(--on-side);border-radius:999px;padding:7px 14px;font-size:.88rem}
+
+main{min-width:0}
+.hero{position:relative;overflow:hidden;background:#0b1f3a;color:#fff;min-height:540px;display:flex;align-items:center}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s}
+.slide.on{opacity:1}
+.slide svg,.slide img{width:100%;height:100%;display:block;object-fit:cover}
+.ov{position:absolute;inset:0;background:linear-gradient(90deg,#0b1f3a 0%,rgba(11,31,58,.94) 38%,rgba(11,31,58,.45) 70%,rgba(11,31,58,.1) 100%)}
+.htxt{position:relative;z-index:2;padding:64px 56px 96px;max-width:760px}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1.5px solid #fff;color:#fff;text-decoration:none;padding:8px 16px;border-radius:999px;font-weight:700;font-size:.92rem}
+.pill:hover{background:#fff;color:#0b1f3a}
+.pill::after{content:"\2193"}
+.big{font:700 clamp(2.1rem,4.6vw,3.5rem)/1.08 var(--serif);letter-spacing:-.01em;margin:26px 0 16px}
+.lead{color:#c9d6ec;font-size:1.15rem;max-width:52ch;margin:0}
+.ctl{position:absolute;z-index:3;left:56px;right:56px;bottom:22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#cap{font-weight:700;font-size:.95rem;flex:1;min-width:160px}
+.dots{display:flex;gap:8px}
+.dots button{width:12px;height:12px;border-radius:50%;border:2px solid #fff;background:none;padding:0}
+.dots button[aria-current="true"]{background:var(--amber);border-color:var(--amber)}
+.ctl .cb{width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(255,255,255,.6);background:rgba(11,31,58,.5);color:#fff;font-size:1rem;line-height:1}
+.ctl .cb:hover{background:rgba(255,255,255,.18)}
+
+.in{padding:0 56px 40px;max-width:972px}
+.pick{margin:40px 0 0;background:var(--soft);border-radius:20px;padding:28px}
+.pick h2{font:700 1.3rem var(--serif);margin:0 0 14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tabs button{border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:8px 18px;font-weight:700}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+#ptitle{font-weight:700;margin:0 0 8px}
+#psteps{margin:0 0 18px;padding-left:22px}
+#psteps li{margin:6px 0}
+.go{display:inline-block;background:var(--amber);color:var(--amber-ink);text-decoration:none;font-weight:700;padding:12px 22px;border-radius:10px;border:0}
+.go:hover{filter:brightness(1.06)}
+
+section{padding:64px 0 0}
+h2.s{font:700 clamp(1.6rem,3vw,2.1rem)/1.15 var(--serif);margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 24px}
+.about p{max-width:62ch;margin:0 0 14px;font-size:1.08rem}
+.rows{list-style:none;margin:0;padding:0;counter-reset:r}
+.rows li{counter-increment:r;display:grid;grid-template-columns:56px 1fr;gap:6px 16px;padding:18px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows li::before{content:counter(r,decimal-leading-zero);font:700 1.5rem var(--serif);color:var(--link);grid-row:span 2}
+.rows b{font-size:1.05rem}.rows span{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 15px;font-size:.9rem;font-weight:500}
+.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.rl{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;padding:16px 18px;border:1px solid var(--line);background:var(--card);border-radius:12px;margin:0 0 10px}
+.rl b{display:block}.rl span{color:var(--muted);font-size:.95rem}
+.rl a{font-weight:700;text-decoration:none;white-space:nowrap}
+.rl a:hover{text-decoration:underline}
+.sk{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:170px 1fr;gap:12px}
+.sk:last-child{border-bottom:1px solid var(--line)}
+.sk h3{font:700 1.05rem var(--serif);margin:4px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none;margin:0;padding:0}
+.tags li{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 13px;font-size:.92rem}
+.tl{list-style:none;margin:0;padding:0 0 0 30px;border-left:3px solid var(--link);display:grid;gap:22px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-39px;top:5px;width:15px;height:15px;border-radius:50%;background:var(--amber);border:3px solid var(--link)}
+.tl b{display:block;font:700 1.1rem var(--serif)}.tl span{color:var(--muted)}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.cbox dl{display:grid;grid-template-columns:96px 1fr;gap:10px 12px;margin:0;align-content:start}
+.cbox dt{color:var(--muted)}.cbox dd{margin:0;overflow-wrap:anywhere}
+.cp{margin-left:8px;font-size:.75rem;border:1px solid var(--line);background:none;color:var(--muted);border-radius:6px;padding:1px 8px}
+.cbox h3{font:700 1.2rem var(--serif);margin:0 0 12px}
+label{display:block;font-size:.88rem;font-weight:700;margin:0 0 10px}
+input,select{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font:inherit}
+.fnote{font-size:.85rem;color:var(--muted);margin:10px 0 0}
+footer{padding:48px 0 8px;color:var(--muted);font-size:.9rem}
+
+@media (max-width:960px){
+ body{grid-template-columns:1fr}
+ aside{position:static;height:auto;padding:28px 22px}
+ aside nav{grid-template-columns:repeat(3,1fr);gap:0 14px}
+ .sidefoot{margin-top:0}
+ .hero{min-height:520px}
+ .ov{background:linear-gradient(180deg,rgba(11,31,58,.92),rgba(11,31,58,.78))}
+ .htxt{padding:44px 22px 100px}
+ .ctl{left:22px;right:22px}
+ .in{padding:0 22px 32px}
+ .cbox{grid-template-columns:1fr}
+}
+@media (max-width:560px){.sk{grid-template-columns:1fr;gap:6px}.rl{grid-template-columns:1fr}.cbox dl{grid-template-columns:1fr;gap:2px}.cbox dt{margin-top:8px}aside nav{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slide{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="p"><circle cx="0" cy="-64" r="26" style="fill:var(--h)"/><path d="M-42 0a42 42 0 0 1 84 0v70h-84z" style="fill:var(--b)"/></g>
+</defs></svg>
+
+<aside>
+<div class="mono" aria-hidden="true">S</div>
+<div><h1>Sumanth</h1><p class="ttl">Sr. Technical Recruiter | Sr. IT Talent Acquisition Specialist<br>Origin Tek Solutions</p></div>
+<div class="mini"><div><b>5 yrs</b><span>in IT recruiting</span></div><div><b>100+</b><span>prime vendor and direct client connections</span></div></div>
+<div class="acts">
+<a class="main" id="mailbtn" href="#" target="_blank" rel="noopener">Send an email</a>
+<a href="tel:+14695292447">Call +1 (469) 529-2447</a>
+<a href="https://www.linkedin.com/in/sumanth-reddy-812213304" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://originteksolutions.com/" target="_blank" rel="noopener">Company website</a>
+<button id="vcf" type="button">Save my contact</button>
+</div>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#do">What I do</a><a href="#roles">Roles</a><a href="#skills">Skills</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+<div class="sidefoot"><div id="qrbox" title="Scan to open this page"></div><button id="theme" type="button">Light / dark</button></div>
+</aside>
+
+<main id="top">
+<div class="hero" id="hero">
+<div class="slides" id="slides">
+
+<div class="slide on" data-cap="01 · Understand the need" aria-hidden="false">
+<svg viewBox="0 0 1200 560" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Recruiter and client discussing a job requirement in front of a board">
+<rect width="1200" height="560" fill="#12305c"/>
+<circle cx="1060" cy="110" r="170" fill="#ffb020" opacity=".12"/><circle cx="680" cy="500" r="220" fill="#b7c6de" opacity=".1"/>
+<rect x="690" y="64" width="320" height="200" rx="16" fill="#eef3fb"/>
+<path d="M726 112h170M726 146h230M726 180h130M726 214h200" stroke="#5b84d6" stroke-width="11" stroke-linecap="round"/>
+<circle cx="968" cy="106" r="15" fill="#ffb020"/>
+<use href="#p" transform="translate(720 380)" style="--h:#f1c9a5;--b:#ffb020"/>
+<use href="#p" transform="translate(990 380)" style="--h:#c58c63;--b:#b7c6de"/>
+<rect x="560" y="404" width="620" height="26" rx="13" fill="#eef3fb"/>
+<rect x="560" y="430" width="620" height="130" fill="#0b1f3a" opacity=".55"/>
+<rect x="800" y="380" width="110" height="24" rx="5" fill="#111e33"/>
+</svg></div>
+
+<div class="slide" data-cap="02 · Source &amp; screen" aria-hidden="true">
+<svg viewBox="0 0 1200 560" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Candidate profile cards with one highlighted and a magnifying glass">
+<rect width="1200" height="560" fill="#17396b"/>
+<circle cx="1080" cy="470" r="190" fill="#ffb020" opacity=".12"/><circle cx="640" cy="90" r="160" fill="#b7c6de" opacity=".1"/>
+<g transform="translate(580 120)"><rect width="170" height="240" rx="16" fill="#eef3fb"/><circle cx="85" cy="62" r="30" fill="#f1c9a5"/><path d="M30 130h110M45 162h80M30 194h110" stroke="#a9bde0" stroke-width="11" stroke-linecap="round"/></g>
+<g transform="translate(780 120)"><rect width="170" height="240" rx="16" fill="#eef3fb" stroke="#ffb020" stroke-width="7"/><circle cx="85" cy="62" r="30" fill="#c58c63"/><path d="M30 130h110M45 162h80M30 194h110" stroke="#a9bde0" stroke-width="11" stroke-linecap="round"/><circle cx="160" cy="6" r="24" fill="#ffb020"/><path d="M148 6l9 10 16-19" stroke="#0b1f3a" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(980 120)"><rect width="170" height="240" rx="16" fill="#eef3fb"/><circle cx="85" cy="62" r="30" fill="#e0ac84"/><path d="M30 130h110M45 162h80M30 194h110" stroke="#a9bde0" stroke-width="11" stroke-linecap="round"/></g>
+<circle cx="760" cy="330" r="72" fill="#b7c6de" fill-opacity=".18" stroke="#ffb020" stroke-width="14"/>
+<path d="M812 382l62 64" stroke="#ffb020" stroke-width="20" stroke-linecap="round"/>
+</svg></div>
+
+<div class="slide" data-cap="03 · Coordinate interviews" aria-hidden="true">
+<svg viewBox="0 0 1200 560" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Interview calendar linked to a video call with two people">
+<rect width="1200" height="560" fill="#0f2b52"/>
+<circle cx="640" cy="470" r="200" fill="#ffb020" opacity=".1"/><circle cx="1090" cy="90" r="150" fill="#b7c6de" opacity=".12"/>
+<rect x="590" y="110" width="310" height="320" rx="18" fill="#eef3fb"/>
+<path d="M608 110h274a18 18 0 0 1 18 18v38H590v-38a18 18 0 0 1 18-18z" fill="#5b84d6"/>
+<g fill="#d3deef"><rect x="616" y="196" width="50" height="50" rx="10"/><rect x="682" y="196" width="50" height="50" rx="10"/><rect x="748" y="196" width="50" height="50" rx="10"/><rect x="814" y="196" width="50" height="50" rx="10"/><rect x="616" y="262" width="50" height="50" rx="10"/><rect x="748" y="262" width="50" height="50" rx="10"/><rect x="814" y="262" width="50" height="50" rx="10"/><rect x="616" y="328" width="50" height="50" rx="10"/><rect x="682" y="328" width="50" height="50" rx="10"/><rect x="814" y="328" width="50" height="50" rx="10"/></g>
+<rect x="682" y="262" width="50" height="50" rx="10" fill="#ffb020"/>
+<rect x="748" y="328" width="50" height="50" rx="10" fill="#ffb020" opacity=".55"/>
+<path d="M740 290C820 290 830 250 950 250" stroke="#ffb020" stroke-width="6" stroke-dasharray="9 11" fill="none" stroke-linecap="round"/>
+<rect x="940" y="150" width="230" height="180" rx="16" fill="#111e33" stroke="#eef3fb" stroke-width="5"/>
+<use href="#p" transform="translate(1002 282) scale(.6)" style="--h:#f1c9a5;--b:#ffb020"/>
+<use href="#p" transform="translate(1108 282) scale(.6)" style="--h:#c58c63;--b:#b7c6de"/>
+<circle cx="1055" cy="362" r="14" fill="#ffb020"/>
+</svg></div>
+
+<div class="slide" data-cap="04 · Close &amp; follow up" aria-hidden="true">
+<svg viewBox="0 0 1200 560" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Two people shaking hands under a success checkmark">
+<rect width="1200" height="560" fill="#14335f"/>
+<circle cx="1070" cy="460" r="190" fill="#b7c6de" opacity=".1"/>
+<circle cx="860" cy="150" r="76" fill="#ffb020"/>
+<path d="M824 150l26 27 52-56" stroke="#0b1f3a" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g><circle cx="640" cy="110" r="9" fill="#ffb020"/><circle cx="1010" cy="90" r="8" fill="#eef3fb"/><rect x="700" y="60" width="16" height="16" rx="3" fill="#b7c6de" transform="rotate(25 708 68)"/><rect x="1040" y="200" width="14" height="14" rx="3" fill="#ffb020" transform="rotate(-20 1047 207)"/><circle cx="700" cy="250" r="7" fill="#eef3fb"/><circle cx="1100" cy="300" r="10" fill="#b7c6de"/></g>
+<use href="#p" transform="translate(770 410)" style="--h:#f1c9a5;--b:#ffb020"/>
+<use href="#p" transform="translate(950 410)" style="--h:#c58c63;--b:#b7c6de"/>
+<path d="M792 372L860 352L928 372" stroke="#e0ac84" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="560" y="480" width="640" height="80" fill="#0b1f3a" opacity=".55"/>
+</svg></div>
+
+</div>
+<div class="ov"></div>
+<div class="htxt">
+<a class="pill" href="#contact">Click to connect with candidates &amp; hiring teams</a>
+<h2 class="big">Right people. Right IT roles. No guesswork.</h2>
+<p class="lead">I’m Sumanth, a Senior Technical Recruiter at Origin Tek Solutions in Charlotte, NC. I help IT professionals find their next role and help hiring teams find people they can trust.</p>
+</div>
+<div class="ctl">
+<span id="cap" aria-live="off"></span>
+<div class="dots" id="dots"></div>
+<button class="cb" id="prev" type="button" aria-label="Previous slide">‹</button>
+<button class="cb" id="pp" type="button" aria-label="Pause slideshow">❚❚</button>
+<button class="cb" id="next" type="button" aria-label="Next slide">›</button>
+</div>
+</div>
+
+<div class="in">
+<div class="pick">
+<h2>Where would you like to start?</h2>
+<div class="tabs" id="tabs"><button type="button" data-k="hire" aria-pressed="true">I’m hiring</button><button type="button" data-k="seek" aria-pressed="false">I’m job hunting</button></div>
+<p id="ptitle"></p><ol id="psteps"></ol>
+<a class="go" id="pgo" href="#" target="_blank" rel="noopener"></a>
+</div>
+
+<section id="about" class="about">
+<h2 class="s">About me</h2>
+<p>I connect skilled technology professionals with the right opportunities. I partner with clients and hiring managers to understand what a role really needs, then find, screen and present candidates who fit both the technical requirements and the team.</p>
+<p>With 5 years of experience and 100+ connections with prime vendors and direct clients, I follow each requirement from the first call to onboarding.</p>
+<p>I believe good recruiting is clear communication: honest job details for candidates, and well-vetted profiles for clients.</p>
+</section>
+
+<section id="do">
+<h2 class="s">What I do</h2><p class="sub">End-to-end technical recruiting.</p>
+<ol class="rows">
+<li><b>Requirement analysis</b><span>Break down job descriptions, tech stacks, must-have skills and project context with clients and hiring managers.</span></li>
+<li><b>Sourcing</b><span>Find talent through job boards, LinkedIn, referrals and a maintained candidate pipeline.</span></li>
+<li><b>Screening &amp; assessment</b><span>Evaluate technical background, project experience, communication and availability before submitting profiles.</span></li>
+<li><b>Submission &amp; coordination</b><span>Prepare profiles, schedule interviews and keep both sides updated on feedback.</span></li>
+<li><b>Offer &amp; onboarding</b><span>Support negotiation, documentation and a smooth start.</span></li>
+<li><b>Relationship management</b><span>Build long-term relationships with clients, vendors and candidates through consistent follow-up.</span></li>
+</ol>
+</section>
+
+<section id="roles">
+<h2 class="s">Roles I recruit for</h2><p class="sub">Filter by area, then send your resume for the one that fits.</p>
+<div class="filters" id="filters" role="group" aria-label="Filter roles"><button type="button" data-c="all" aria-pressed="true">All</button><button type="button" data-c="sw" aria-pressed="false">Software</button><button type="button" data-c="cl" aria-pressed="false">Cloud &amp; Security</button><button type="button" data-c="da" aria-pressed="false">Data &amp; AI</button><button type="button" data-c="qa" aria-pressed="false">QA &amp; Business</button></div>
+<div id="rolelist"></div>
+</section>
+
+<section id="skills">
+<h2 class="s">Skills</h2><p class="sub">What I recruit for, and how.</p>
+<div class="sk"><h3>Recruiting</h3><ul class="tags"><li>Full-cycle recruiting</li><li>Technical sourcing</li><li>Boolean search</li><li>Candidate screening</li><li>Client management</li><li>Offer negotiation</li><li>Pipeline building</li><li>W2 / C2C / 1099 hiring</li></ul></div>
+<div class="sk"><h3>IT domains</h3><ul class="tags"><li>Software development</li><li>Java / .NET / Python</li><li>Cloud &amp; DevOps</li><li>Data &amp; analytics</li><li>QA &amp; testing</li><li>Business analysis</li><li>ERP &amp; enterprise apps</li><li>AI &amp; machine learning</li><li>Generative AI</li><li>Data engineering</li><li>Data science</li><li>Cybersecurity</li></ul></div>
+<div class="sk"><h3>Tools</h3><ul class="tags"><li>LinkedIn Recruiter</li><li>Applicant tracking systems</li><li>Job boards</li><li>Microsoft Office</li><li>AI tools</li><li>Email &amp; phone outreach</li></ul></div>
+</section>
+
+<section id="process">
+<h2 class="s">How I work</h2><p class="sub">The same clear path for every requirement.</p>
+<ol class="tl">
+<li><b>Understand the need</b><span>Intake call with the client to define skills, budget, location and timeline.</span></li>
+<li><b>Source &amp; engage</b><span>Search, reach out and share clear role details with candidates.</span></li>
+<li><b>Screen</b><span>Check technical fit, experience, communication and work authorization.</span></li>
+<li><b>Submit &amp; schedule</b><span>Present strong profiles and coordinate interviews.</span></li>
+<li><b>Close &amp; follow up</b><span>Manage offers, onboarding and ongoing check-ins.</span></li>
+</ol>
+</section>
+
+<section id="contact">
+<h2 class="s">Contact</h2><p class="sub">Hiring for an IT role, or looking for your next one? Reach out.</p>
+<div class="cbox">
+<dl>
+<dt>Name</dt><dd>Sumanth</dd>
+<dt>Designation</dt><dd>Sr. IT Talent Acquisition Specialist</dd>
+<dt>Company</dt><dd>Origin Tek Solutions</dd>
+<dt>Phone</dt><dd><a href="tel:+14695292447">+1 (469) 529-2447</a><button class="cp" type="button" data-copy="+1 (469) 529-2447">Copy</button></dd>
+<dt>Email</dt><dd><a href="mailto:jordan@originteksolutions.com">jordan@originteksolutions.com</a><button class="cp" type="button" data-copy="jordan@originteksolutions.com">Copy</button></dd>
+<dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/sumanth-reddy-812213304" target="_blank" rel="noopener">linkedin.com/in/sumanth-reddy-812213304</a></dd>
+<dt>Website</dt><dd><a href="https://originteksolutions.com/" target="_blank" rel="noopener">originteksolutions.com</a></dd>
+<dt>Address</dt><dd>9700 Research Dr # 122, Charlotte, NC 28262</dd>
+</dl>
+<form id="rform">
+<h3>Send your resume</h3>
+<label>Your name<input id="fn" required autocomplete="name"></label>
+<label>Your email<input id="fe" type="email" required autocomplete="email"></label>
+<label>Role<select id="fr"><option>Any suitable role</option></select></label>
+<button class="go" type="submit">Draft email to Sumanth</button>
+<p class="fnote">Opens a Gmail draft addressed to me. Attach your resume (PDF or Word) before sending.</p>
+</form>
+</div>
+</section>
+<footer>© Sumanth · Origin Tek Solutions</footer>
+</div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+(function(){
+var EMAIL="jordan@originteksolutions.com";
+function gm(s,b){return "https://mail.google.com/mail/?view=cm&fs=1&to="+EMAIL+"&su="+encodeURIComponent(s)+(b?"&body="+encodeURIComponent(b):"")}
+document.getElementById("mailbtn").href=gm("Hello Sumanth");
+
+/* slideshow */
+var slides=document.querySelectorAll(".slide"),dotsEl=document.getElementById("dots"),cap=document.getElementById("cap"),hero=document.getElementById("hero"),ppb=document.getElementById("pp");
+var cur=0,timer=null,playing=!(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches);
+slides.forEach(function(s,i){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Show slide "+(i+1));b.addEventListener("click",function(){go(i)});dotsEl.appendChild(b)});
+function go(n){
+  cur=(n+slides.length)%slides.length;
+  slides.forEach(function(s,i){s.classList.toggle("on",i===cur);s.setAttribute("aria-hidden",i!==cur)});
+  dotsEl.querySelectorAll("button").forEach(function(b,i){b.setAttribute("aria-current",i===cur)});
+  cap.innerHTML=slides[cur].dataset.cap;
+}
+function start(){stop();if(playing)timer=setInterval(function(){go(cur+1)},5500)}
+function stop(){if(timer){clearInterval(timer);timer=null}}
+document.getElementById("prev").addEventListener("click",function(){go(cur-1);start()});
+document.getElementById("next").addEventListener("click",function(){go(cur+1);start()});
+ppb.addEventListener("click",function(){playing=!playing;ppb.textContent=playing?"❚❚":"▶";ppb.setAttribute("aria-label",playing?"Pause slideshow":"Play slideshow");start()});
+hero.addEventListener("mouseenter",stop);hero.addEventListener("mouseleave",start);
+hero.addEventListener("focusin",stop);hero.addEventListener("focusout",start);
+ppb.textContent=playing?"❚❚":"▶";
+go(0);start();
+
+/* audience picker */
+var P={
+hire:{t:"Great. Here’s how we can work together:",s:["Send me the job description, the must-have skills, budget and timeline.","I source and screen candidates against your requirement.","You receive well-vetted profiles, and I coordinate interviews."],b:"Share a requirement",u:gm("New requirement","Hi Sumanth,\n\nI’d like to share a requirement.\nRole:\nMust-have skills:\nLocation:\nBudget:\nTimeline:\n\nThanks")},
+seek:{t:"Great. Here’s how I can help:",s:["Send me your resume, the role you want, your location, work authorization and availability.","I review the fit and set up a call with you.","I share the role details and get your okay before I submit you."],b:"Send my resume",u:gm("Looking for a new role","Hi Sumanth,\n\nI’m looking for a new role. My resume is attached.\nRole I want:\nLocation:\nWork authorization:\nAvailable from:\n\nThanks")}};
+var tabs=document.getElementById("tabs"),pt=document.getElementById("ptitle"),ps=document.getElementById("psteps"),pg=document.getElementById("pgo");
+function pick(k){
+  tabs.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.k===k)});
+  var d=P[k];pt.textContent=d.t;ps.innerHTML="";
+  d.s.forEach(function(x){var li=document.createElement("li");li.textContent=x;ps.appendChild(li)});
+  pg.textContent=d.b;pg.href=d.u;
+}
+tabs.addEventListener("click",function(e){var b=e.target.closest("button");if(b)pick(b.dataset.k)});
+pick("hire");
+
+/* roles */
+var roles=[["Java Developer","Backend and enterprise application development.","sw"],[".NET Developer","C# and .NET application development.","sw"],["Python Developer","Application, automation and data-driven development.","sw"],["Cloud / DevOps Engineer","Cloud platforms, CI/CD and infrastructure automation.","cl"],["Cybersecurity Engineer","Security engineering and risk protection.","cl"],["Data Engineer","Pipelines, warehousing and big data platforms.","da"],["AI / ML Engineer","Machine learning, generative AI and data science.","da"],["QA / Test Engineer","Manual and automation testing.","qa"],["Business Analyst","Requirements, process analysis and stakeholder work.","qa"]];
+var list=document.getElementById("rolelist"),sel=document.getElementById("fr");
+roles.forEach(function(r){
+  var d=document.createElement("div");d.className="rl";d.dataset.c=r[2];
+  var w=document.createElement("div"),b=document.createElement("b"),s=document.createElement("span");
+  b.textContent=r[0];s.textContent=r[1];w.append(b,s);
+  var a=document.createElement("a");a.target="_blank";a.rel="noopener";a.textContent="Send resume →";
+  a.href=gm("Resume for "+r[0],"Hi Sumanth,\n\nI’m interested in the "+r[0]+" role. My resume is attached.\n\nThanks");
+  d.append(w,a);list.appendChild(d);
+  var o=document.createElement("option");o.textContent=r[0];sel.appendChild(o);
+});
+document.getElementById("filters").addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+  list.querySelectorAll(".rl").forEach(function(c){c.hidden=!(b.dataset.c==="all"||c.dataset.c===b.dataset.c)});
+});
+
+/* resume form */
+document.getElementById("rform").addEventListener("submit",function(e){
+  e.preventDefault();
+  var n=document.getElementById("fn").value,m=document.getElementById("fe").value,r=sel.value;
+  window.open(gm("Resume: "+r+" ("+n+")","Hi Sumanth,\n\nMy name is "+n+" and my email is "+m+". I’m interested in: "+r+".\nMy resume is attached.\n\nThanks"),"_blank","noopener");
+});
+
+/* save contact */
+document.getElementById("vcf").addEventListener("click",function(){
+  var v="BEGIN:VCARD\nVERSION:3.0\nFN:Sumanth\nN:;Sumanth;;;\nORG:Origin Tek Solutions\nTITLE:Sr. IT Talent Acquisition Specialist\nTEL;TYPE=WORK,VOICE:+14695292447\nEMAIL;TYPE=WORK:"+EMAIL+"\nURL:https://originteksolutions.com/\nADR;TYPE=WORK:;;9700 Research Dr # 122;Charlotte;NC;28262;USA\nEND:VCARD";
+  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([v],{type:"text/vcard"}));a.download="Sumanth.vcf";document.body.appendChild(a);a.click();a.remove();
+});
+
+/* QR */
+var qb=document.getElementById("qrbox");
+try{var q=qrcode(0,"M");q.addData(location.href.split("#")[0]);q.make();qb.innerHTML=q.createSvgTag(4,0)}catch(e){qb.hidden=true}
+
+/* copy */
+document.querySelectorAll(".cp").forEach(function(b){b.addEventListener("click",function(){
+  function done(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},1500)}
+  if(navigator.clipboard){navigator.clipboard.writeText(b.dataset.copy).then(done,function(){})}
+})});
+
+/* theme */
+var root=document.documentElement;
+try{var s=localStorage.getItem("theme");if(s)root.setAttribute("data-theme",s)}catch(e){}
+document.getElementById("theme").addEventListener("click",function(){
+  var n=getComputedStyle(root).colorScheme==="dark"?"light":"dark";
+  root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}
+});
+})();
+</script>
+</body>
+</html>
